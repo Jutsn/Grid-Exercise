@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://1b35qlsvp8v"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_7do8o"]
+
+[node name="Grid-Faces" type="Sprite2D"]
+scale = Vector2(95, 95)
+texture = SubResource("CanvasTexture_7do8o")

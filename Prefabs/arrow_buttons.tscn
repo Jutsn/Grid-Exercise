@@ -1,0 +1,137 @@
+[gd_scene load_steps=7 format=3 uid="uid://bf1vxgkmudg6i"]
+
+[ext_resource type="StyleBox" uid="uid://bk60q7qam4d07" path="res://Pfeile.tres" id="1_6aoeg"]
+[ext_resource type="Script" uid="uid://2urpbui37w6m" path="res://Skripte/ArrowButtonsUIBehaviour.gd" id="1_mfq8q"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2nifc"]
+bg_color = Color(0, 0.643797, 0.921407, 1)
+border_width_top = 3
+border_width_right = 3
+border_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wkftn"]
+bg_color = Color(0, 0.643797, 0.921407, 1)
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q4iis"]
+bg_color = Color(0, 0.643797, 0.921407, 1)
+border_width_left = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m3clv"]
+bg_color = Color(0, 0.643797, 0.921407, 1)
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+
+[node name="ArrowButtons" type="Control"]
+layout_mode = 3
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_mfq8q")
+
+[node name="Button TopLeft" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -71.0
+offset_top = -89.0
+offset_right = -24.0
+offset_bottom = -46.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = ExtResource("1_6aoeg")
+
+[node name="Button TopRight" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 20.0
+offset_top = -89.0
+offset_right = 67.0
+offset_bottom = -46.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_2nifc")
+
+[node name="Button BotRight" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 20.0
+offset_top = 43.0
+offset_right = 67.0
+offset_bottom = 86.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_wkftn")
+
+[node name="Button BotLeft" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -71.0
+offset_top = 43.0
+offset_right = -24.0
+offset_bottom = 86.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_q4iis")
+
+[node name="Button Left" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -111.0
+offset_top = -4.00003
+offset_right = -72.0
+offset_bottom = 34.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -0.785397
+theme_override_styles/normal = ExtResource("1_6aoeg")
+
+[node name="Button Right" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 57.0
+offset_top = -4.0
+offset_right = 96.0
+offset_bottom = 34.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -0.785397
+theme_override_styles/normal = SubResource("StyleBoxFlat_m3clv")
+
+[connection signal="button_up" from="Button TopLeft" to="." method="_on_button_top_left_up"]
+[connection signal="button_up" from="Button TopRight" to="." method="_on_button_top_right_up"]
+[connection signal="button_up" from="Button BotRight" to="." method="_on_button_bot_right_up"]
+[connection signal="button_up" from="Button BotLeft" to="." method="_on_button_bot_left_up"]
+[connection signal="button_up" from="Button Left" to="." method="_on_button_left_up"]
+[connection signal="button_up" from="Button Right" to="." method="_on_button_right_up"]

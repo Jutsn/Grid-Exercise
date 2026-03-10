@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://ds36sfao0atdw"]
+
+[ext_resource type="Script" uid="uid://cj0muk1hig11l" path="res://Skripte/PlayerMovementHex.gd" id="1_y6xdh"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_ebq2e"]
+
+[node name="Player" type="Sprite2D"]
+modulate = Color(0.832688, 0.00031593, 0.777015, 1)
+z_index = 1
+scale = Vector2(95, 95)
+texture = SubResource("CanvasTexture_ebq2e")
+script = ExtResource("1_y6xdh")
